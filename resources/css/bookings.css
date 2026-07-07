@@ -1,0 +1,107 @@
+/* resources/css/bookings.css */
+
+:root {
+    --primary: #4f46e5;
+    --danger: #ef4444;
+    --bg-gray: #f8fafc;
+    --border: #e2e8f0;
+}
+
+body {
+    background-color: var(--bg-gray);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* The Card Wrapper */
+.booking-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+/* Table Styling */
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* This is the secret for alignment! */
+}
+
+.custom-table th {
+    background-color: #f1f5f9;
+    color: #64748b;
+    text-align: left;
+    padding: 15px 20px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid var(--border);
+}
+
+.custom-table td {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--border);
+    color: #334155;
+    font-size: 14px;
+}
+
+/* Status Badge */
+.badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* Action Button */
+.btn-cancel {
+    color: var(--danger);
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-cancel:hover {
+    text-decoration: underline;
+}
+
+/* Flash Message Styles */
+.alert {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    animation: slideIn 0.5s ease-out;
+}
+
+.alert-success {
+    background-color: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+.alert-info {
+    background-color: #fef9c3;
+    color: #854d0e;
+    border: 1px solid #fef08a;
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
